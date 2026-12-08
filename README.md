@@ -1,3 +1,3 @@
 # demo
 my first git repo
-- Parth Srivastava
+- Parth Srivastava (IITK)
